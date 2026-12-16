@@ -6,23 +6,15 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 09:20:05 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:19:40 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>长沙出台基础测绘“十五五”规划，部署测绘地理信息大模型创新工程</title>
-      <link>https://feng.ifeng.com/c/8ynxGxm1UNq</link>
-      <guid isPermaLink="true">https://feng.ifeng.com/c/8ynxGxm1UNq</guid>
-      <category>自然资源 · AI</category>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
-      <description>长沙晚报·掌上长沙（长沙市自然资源和规划局）：经长沙市人民政府同意，长沙市自然资源和规划局印发《长沙市基础测绘“十五五”规划》，明确2026—2030年全市基础测绘目标、任务和重大工程，提出到2030年建成全国先进的新型基础测绘时空信息服务高地。规划从七个方面部署任务，明确同步实施测绘基准提升、遥感资源统筹、实景三维数据建设与更新、大比例尺地形图更新、地理信息公共服务、测绘地理信息大模型创新六大工程，推动测绘能力从数据供给向时空赋能升级；面向低空经济、智能驾驶构建高精度地图数据底座与动态地图服务平台。</description>
-    </item>
-    <item>
-      <title>深圳市政务服务和数据管理局关于发布《2026年政务领域人工智能应用场景清单（第二批）》的通知</title>
-      <link>https://www.sz.gov.cn/szzsj/gkmlpt/content/13/13106/post_13106797.html</link>
-      <guid isPermaLink="true">https://www.sz.gov.cn/szzsj/gkmlpt/content/13/13106/post_13106797.html</guid>
+      <title>北京备案生成式人工智能大模型超300款</title>
+      <link>https://www.news.cn/20261215/cd286f1404b24d35a6ba5200cd17c020/c.html</link>
+      <guid isPermaLink="true">https://www.news.cn/20261215/cd286f1404b24d35a6ba5200cd17c020/c.html</guid>
       <category>地方政府 · AI 落地</category>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-      <description>深圳市政务服务和数据管理局：深圳市政务服务和数据管理局发布《2026年政务领域人工智能应用场景清单（第二批）》，共35个应用场景，进一步开放政务领域人工智能应用场景。依据《深圳市打造人工智能先锋城市的若干措施》（深工信规〔2024〕13号），经征集与遴选产生；本年度清单原计划分三批发布，第三批与第二批合并发布，要求各责任单位加快推进场景落地应用，推动政务领域智能化水平提质增效。（发布日期2026-12-10）</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+      <description>新华网（北京市经济和信息化局）：12月15日北京市政府新闻办发布会，市经信局披露前三季度数字经济增加值同比增长7.7%、累计完成336款生成式AI大模型备案；围绕国家人工智能+六大行动丰富场景供给，推动词元经济、智能体经济、具身智能成链成群。</description>
     </item>
   </channel>
 </rss>
