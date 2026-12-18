@@ -6,15 +6,47 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:19:40 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:16:14 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>北京备案生成式人工智能大模型超300款</title>
-      <link>https://www.news.cn/20261215/cd286f1404b24d35a6ba5200cd17c020/c.html</link>
-      <guid isPermaLink="true">https://www.news.cn/20261215/cd286f1404b24d35a6ba5200cd17c020/c.html</guid>
+      <title>市商务委等八部门关于印发《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》的通知</title>
+      <link>https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html</link>
+      <guid isPermaLink="true">https://sww.sh.gov.cn/zwgkgfqtzcwj/20261217/87bd1e921e224c639f039798561f9627.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>上海市商务委员会等八部门：上海市商务委、经济信息化委、发展改革委、教委、文化旅游局、民政局、市委网信办、市场监管局联合印发行动方案，落实商务部等8部门《关于加快“人工智能+消费”发展的实施意见》，围绕人工智能+商品消费、服务消费、商业创新应用、消费场景、主题活动、发展环境六方面部署18项举措，目标到2028年智能终端、具身智能、智慧服务等新型消费供给持续扩大，打造一批全国影响力的“人工智能+消费”品牌企业。（成文2026-12-11，发布2026-12-17）</description>
+    </item>
+    <item>
+      <title>关于发布2026年度“新一代信息通信技术创新”专项人工智能部分方向拟立项课题公示的通知</title>
+      <link>https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261217_269800.html</link>
+      <guid isPermaLink="true">https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261217_269800.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+      <description>北京市科学技术委员会、中关村科技园区管理委员会：北京市科委、中关村管委会依据《北京市科技计划项目（课题）管理办法》，公示2026年度“新一代信息通信技术创新”专项人工智能部分方向拟立项课题清单，公示期为2026年12月10日至16日，接受社会书面异议。（成文2026-12-10，发布2026-12-17）</description>
+    </item>
+    <item>
+      <title>山东省文化和旅游厅关于公布2026年度AIGC赋能沉浸式体验项目和标志性内容产品遴选结果的通知</title>
+      <link>http://whhly.shandong.gov.cn/art/2026/12/15/art_100579_10376155.html</link>
+      <guid isPermaLink="true">http://whhly.shandong.gov.cn/art/2026/12/15/art_100579_10376155.html</guid>
       <category>地方政府 · AI 落地</category>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-      <description>新华网（北京市经济和信息化局）：12月15日北京市政府新闻办发布会，市经信局披露前三季度数字经济增加值同比增长7.7%、累计完成336款生成式AI大模型备案；围绕国家人工智能+六大行动丰富场景供给，推动词元经济、智能体经济、具身智能成链成群。</description>
+      <description>山东省文化和旅游厅：为落实“人工智能+”行动部署、推动齐鲁文化资源数智化转化与沉浸式传播，山东省文旅厅组织开展2026年度AIGC赋能沉浸式体验项目和标志性内容产品遴选并公布入选名单，要求入选单位持续优化运营、更新迭代内容，省厅对项目实施动态管理、定期调度运营数据及成效。</description>
+    </item>
+    <item>
+      <title>福建省生成式人工智能服务已备案信息公告（2026年12月）</title>
+      <link>http://www.fjwx.gov.cn/gs/20261210/3022282.html</link>
+      <guid isPermaLink="true">http://www.fjwx.gov.cn/gs/20261210/3022282.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <description>福建省网信办（福建网信网）：福建省网信办会同相关部门按照《生成式人工智能服务管理暂行办法》有序开展生成式AI服务备案，本月新增“川佰大模型”“艺航大模型”“宙包AI”“灵图数码印花生成大模型”等通过备案，并要求已上线应用或功能在显著位置标明上线编号。</description>
+    </item>
+    <item>
+      <title>北京市政务服务和数据管理局关于印发《推进数智北京创新中心高质量发展工作方案》的通知</title>
+      <link>https://zwfwj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261208_4976350.html</link>
+      <guid isPermaLink="true">https://zwfwj.beijing.gov.cn/zwgk/2024zcwj/202612/t20261208_4976350.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
+      <description>北京市政务服务和数据管理局：京政数发〔2026〕8号文件部署数智北京创新中心五大核心业务，明确推进智慧城市综合应用示范、强化人工智能算法赋能；构建智能感知算法评测赋能应用生态，推进感知算法模型等AI能力对外输出与规模化应用；开展政务大模型测试验证和上线评测服务，建立“先测试、后评审，先评测、后上线”运行管理机制。（成文2026-11-20，发布2026-12-08）</description>
     </item>
   </channel>
 </rss>
