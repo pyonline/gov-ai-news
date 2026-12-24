@@ -6,15 +6,15 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:03:51 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 09:18:58 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>国家发展改革委 国家数据局关于开展数据赋能服务业扩能提质行动的通知</title>
-      <link>https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html</link>
-      <guid isPermaLink="true">https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261223_1410783.html</guid>
-      <category>中央与部委 · AI 政策</category>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
-      <description>国家发展和改革委员会、国家数据局：发改数据〔2026〕1801号通知部署四方面16项行动，推动服务业数智化提质增效。明确依托国家人工智能应用中试基地推进智慧物流系统化集成创新，支持智能辅助诊疗、AI伴游等模式，支持服务业高质量数据集建设和数据标注产业发展，并鼓励参与人工智能治理等国际标准规则制定。</description>
+      <title>数智赋能场景培育和科技成果转化评估服务成交结果公告</title>
+      <link>https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267590.htm</link>
+      <guid isPermaLink="true">https://zjt.fujian.gov.cn/xxgk/tzgg/202612/t20261216_7267590.htm</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+      <description>福建省住房和城乡建设厅：福建省住建厅公布数智赋能场景培育和科技成果转化评估服务成交结果，中标金额33.92万元。服务要求包括构建住建领域人工智能行动路线图及工作建议、编制人工智能+住建产品典型案例清单和可复制经验做法清单、编制城乡建设领域建设科技重点技术图谱等，成果于2027年9月30日前提交。</description>
     </item>
   </channel>
 </rss>
