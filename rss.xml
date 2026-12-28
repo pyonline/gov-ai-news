@@ -6,15 +6,15 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:21:37 +0800</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:05:53 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>广东省人民政府办公厅关于印发广东省地质灾害综合防控能力提升工作方案（2026—2028年）的通知</title>
-      <link>https://www.gd.gov.cn/xxts/content/post_5006934.html</link>
-      <guid isPermaLink="true">https://www.gd.gov.cn/xxts/content/post_5006934.html</guid>
+      <title>浙江详解自然资源保护和利用五年规划</title>
+      <link>http://zj.people.com.cn/n2/2026/1225/c186327-41789298.html</link>
+      <guid isPermaLink="true">http://zj.people.com.cn/n2/2026/1225/c186327-41789298.html</guid>
       <category>自然资源 · AI</category>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-      <description>广东省人民政府办公厅（广东省人民政府门户网站）：粤办函〔2026〕327号（成文2026-12-08，2026-12-18公开发布），由广东省自然资源厅牵头实施。方案提出建设智能化大数据管理平台与智能数据底座，明确「加快人工智能在地质灾害监测预警应用」，利用多源感知与多模态数据融合、人工智能及大数据技术建立地质-气象-水文-人文多因素耦合风险预警模型，实现预警信息智能发布与智能化预警响应体系建设。</description>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+      <description>人民网浙江频道（浙江日报）：浙江省政府新闻办12月24日举行发布会介绍《浙江省&quot;十五五&quot;自然资源保护和利用规划》：抢抓人工智能发展战略机遇，统筹推进&quot;人工智能+自然资源治理&quot;建设，统筹建设自然资源高质量数据集，迭代梅汛、台汛强降雨预警模型，推动灾害风险全域精准防控。</description>
     </item>
   </channel>
 </rss>
