@@ -6,15 +6,15 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:05:53 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:14:17 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>浙江详解自然资源保护和利用五年规划</title>
-      <link>http://zj.people.com.cn/n2/2026/1225/c186327-41789298.html</link>
-      <guid isPermaLink="true">http://zj.people.com.cn/n2/2026/1225/c186327-41789298.html</guid>
-      <category>自然资源 · AI</category>
+      <title>江苏生成式AI再扩容</title>
+      <link>https://js.cnr.cn/gstjjs/20261225/t20261225_527915365.shtml</link>
+      <guid isPermaLink="true">https://js.cnr.cn/gstjjs/20261225/t20261225_527915365.shtml</guid>
+      <category>地方政府 · AI 落地</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>人民网浙江频道（浙江日报）：浙江省政府新闻办12月24日举行发布会介绍《浙江省&quot;十五五&quot;自然资源保护和利用规划》：抢抓人工智能发展战略机遇，统筹推进&quot;人工智能+自然资源治理&quot;建设，统筹建设自然资源高质量数据集，迭代梅汛、台汛强降雨预警模型，推动灾害风险全域精准防控。</description>
+      <description>央广网（新华日报·交汇点）：江苏网信部门披露，截至2026年12月21日全省新增15款完成备案的生成式人工智能服务、33款完成登记的生成式人工智能应用服务，累计备案144款、登记175款，覆盖政务决策、政务服务、审计、医疗医保等场景，并明确已上线应用须公示备案模型名称与备案号或上线编号。</description>
     </item>
   </channel>
 </rss>
