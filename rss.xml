@@ -6,15 +6,47 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:14:17 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:13:38 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>江苏生成式AI再扩容</title>
-      <link>https://js.cnr.cn/gstjjs/20261225/t20261225_527915365.shtml</link>
-      <guid isPermaLink="true">https://js.cnr.cn/gstjjs/20261225/t20261225_527915365.shtml</guid>
+      <title>广州市规划和自然资源局举办全局系统政务智能体平台应用技术专题培训</title>
+      <link>https://ghzyj.gz.gov.cn/xwzx/gzdt/content/post_11174337.html</link>
+      <guid isPermaLink="true">https://ghzyj.gz.gov.cn/xwzx/gzdt/content/post_11174337.html</guid>
+      <category>自然资源 · AI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>广州市规划和自然资源局：广州市规划和自然资源局举办政务智能体平台应用技术专题培训，落实“人工智能+自然资源”部署，已构建“基础大模型+垂类大模型+专业智能体”三级协同技术体系和全局统一政务智能体平台，围绕规划资源“一张图”打造智能时空底座。</description>
+    </item>
+    <item>
+      <title>国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知</title>
+      <link>https://www.mee.gov.cn/zcwj/gwywj/202612/t20261229_1192369.shtml</link>
+      <guid isPermaLink="true">https://www.mee.gov.cn/zcwj/gwywj/202612/t20261229_1192369.shtml</guid>
+      <category>中央与部委 · AI 政策</category>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>中国政府网（生态环境部转载）：国办发〔2026〕34号，2026年12月29日发布。在“科普数智化建设工程”中提出实施“人工智能+科普”行动，建设可供大模型训练的科普语料库与科普可信数据空间，鼓励研发科普智能体，并推进“科普中国”平台数智化升级。</description>
+    </item>
+    <item>
+      <title>人大常委会丨人工智能法草案提请全国人大常委会会议初次审议</title>
+      <link>https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html</link>
+      <guid isPermaLink="true">https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html</guid>
+      <category>中央与部委 · AI 政策</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+      <description>新华社：《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议，共6章81条，明确总体要求、促进发展、分级分类治理、国际合作与法律责任，构建覆盖人工智能全生命周期的安全风险防治体系。</description>
+    </item>
+    <item>
+      <title>上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》的通知</title>
+      <link>https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html</link>
+      <guid isPermaLink="true">https://www.shanghai.gov.cn/nw12344/20261229/05b8f85283d14f2388db7a39b6034ad9.html</guid>
       <category>地方政府 · AI 落地</category>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>央广网（新华日报·交汇点）：江苏网信部门披露，截至2026年12月21日全省新增15款完成备案的生成式人工智能服务、33款完成登记的生成式人工智能应用服务，累计备案144款、登记175款，覆盖政务决策、政务服务、审计、医疗医保等场景，并明确已上线应用须公示备案模型名称与备案号或上线编号。</description>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>上海市人民政府：沪府办发〔2026〕31号，2026年12月29日发布。提出到2028年重点领域智能体应用普及率达85%、带动人工智能产业规模超8500亿元；部署智算基础设施、十万亿参数级基础模型、智能体产品培育、政务智能体与城市空间智能建设等任务。</description>
+    </item>
+    <item>
+      <title>深圳市人民政府关于印发《深圳市全民科学素质行动规划纲要实施方案（2026—2030年）》的通知</title>
+      <link>https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13133639.html</link>
+      <guid isPermaLink="true">https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_13133639.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+      <description>深圳市人民政府：深府函〔2026〕340号，2026年12月29日发布。提出实施“人工智能+科普”行动，鼓励运用大模型辅助科普创作，推动与“i深圳”政务服务平台数据共享与业务协同，并面向人工智能等新就业形态劳动者开展技能提升培训。</description>
     </item>
   </channel>
 </rss>
