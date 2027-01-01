@@ -6,55 +6,71 @@
     <atom:link href="https://pyonline.github.io/gov-ai-news/rss.xml" rel="self" type="application/rss+xml"/>
     <description>每日聚合中国政府部门人工智能相关新闻与政策，重点关注自然资源管理领域</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:08:07 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:02:54 +0800</lastBuildDate>
     <generator>gov-ai-news skill</generator>
     <item>
-      <title>行业模型对接产业一线，青岛探路时空智能</title>
-      <link>https://qd.ifeng.com/c/8zEAd2A1hR7</link>
-      <guid isPermaLink="true">https://qd.ifeng.com/c/8zEAd2A1hR7</guid>
+      <title>“晋智绘”时空智能体上线</title>
+      <link>https://www.stdaily.com/web/gdxw/2026-12/31/content_639222.html</link>
+      <guid isPermaLink="true">https://www.stdaily.com/web/gdxw/2026-12/31/content_639222.html</guid>
       <category>自然资源 · AI</category>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
-      <description>凤凰网山东（青岛市勘察测绘研究院）：报道青岛市勘察测绘研究院自研“春秋·琅琊”时空智能行业模型落地一线业务，建成本地化行业知识库与陆海一体化遥感解译标注数据集，截至12月25日重点业务内网大模型累计调用超110万次；助力青岛获批自然资源部“后土”大模型市级试点，并签约共建国家人工智能应用中试基地（时空地理信息）青岛成果转化中心。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>科技日报（山西省测绘地理信息院）：山西省测绘地理信息院“晋智绘”时空智能体正式上线，融合大模型、GIS工具、海量时空数据与测绘业务流程，已支撑6个部门60余名技术人员，并依托自然资源管理和国土空间规划“一张图”开发耕地占补平衡造地智能选址助手。</description>
     </item>
     <item>
-      <title>湖南省自然资源保护利用“十五五”规划出炉 构建七大体系 绘就自然资源保护利用新图景</title>
-      <link>http://www.hunan.gov.cn/hnszf/hnyw/sy/hnyw1/202612/t20261225_34134697.html</link>
-      <guid isPermaLink="true">http://www.hunan.gov.cn/hnszf/hnyw/sy/hnyw1/202612/t20261225_34134697.html</guid>
+      <title>北京测绘地理信息新规2027年1月1日施行</title>
+      <link>http://bj.people.com.cn/n2/2026/1231/c14540-41795540.html</link>
+      <guid isPermaLink="true">http://bj.people.com.cn/n2/2026/1231/c14540-41795540.html</guid>
+      <category>自然资源 · AI</category>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>人民网北京频道（北京市规划和自然资源委）：新修订《北京市测绘地理信息条例》自2027年1月1日施行，新增“应用服务”专章，提出推进智能化测绘地理信息技术体系建设、支持具身智能等应用、实现地图在线智能审查，建设自然资源管理和国土空间规划“一张图”及智慧城市时空基底。</description>
+    </item>
+    <item>
+      <title>一体两翼·多智协同——广州市规划智能体的应用探索</title>
+      <link>https://www.gz.gov.cn/xw/zwlb/bmdt/content/post_11173003.html</link>
+      <guid isPermaLink="true">https://www.gz.gov.cn/xw/zwlb/bmdt/content/post_11173003.html</guid>
       <category>自然资源 · AI</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
-      <description>湖南省人民政府门户网站：湖南省政府新闻办12月24日发布《湖南省自然资源保护利用“十五五”规划》，提出提升数智赋能的自然资源治理体系，迭代国土空间“一张图”、加快实景三维湖南建设、推进“人工智能+自然资源”，支撑低空经济、自动驾驶等新业态发展。</description>
+      <description>广州市人民政府门户网站（广州市规划和自然资源局）：广州市规划和自然资源局分享规划智能体两年实践，以“知识翼”“时空翼”支撑多智能体协同，落地详规公服设施智能评估、征地报批智能审核等场景，审核效率提升超90%。</description>
     </item>
     <item>
-      <title>“五个第一时间”基层在实践：利川市打造“天空地网+AI”全链条监管体系</title>
-      <link>http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151106.shtml</link>
-      <guid isPermaLink="true">http://zrzyt.hubei.gov.cn/bmdt/sxdt/202612/t20261221_6151106.shtml</guid>
-      <category>自然资源 · AI</category>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
-      <description>湖北省自然资源厅：湖北省自然资源厅介绍利川市整合“利川红”0.5米遥感卫星、无人机、地面感知与本地AI算力，建成“AI智能初判＋无人机实地举证＋少量人工复核”模式，覆盖国土变更调查、耕地“非农化”“非粮化”管控、土地执法与矿产监管，违法线索智能识别准确率达90%以上。</description>
+      <title>央视新闻 | 国家数据局：2027年将深化全国一体化数据市场建设</title>
+      <link>https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html</link>
+      <guid isPermaLink="true">https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205949563503024_pc.html</guid>
+      <category>中央与部委 · AI 政策</category>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0800</pubDate>
+      <description>国家数据局：全国数据工作会议明确2027年将加快出台完善数据规则赋能人工智能创新发展的政策，支持合法获取的数据用于人工智能训练和推理，组织制定《国家数据基础设施建设行动计划》，降低人工智能开发应用门槛。</description>
     </item>
     <item>
-      <title>北京经济技术开发区管理委员会印发《北京经济技术开发区关于推动人工智能终端产业高质量发展的若干措施》的通知</title>
-      <link>https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261230_270929.html</link>
-      <guid isPermaLink="true">https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261230_270929.html</guid>
+      <title>市工业和信息化局关于发布深圳市“人工智能+”场景联合攻关重点项目（第一批）清单的通知</title>
+      <link>http://gxj.sz.gov.cn/gkmlpt/content/13/13140/post_13140528.html?jump=true</link>
+      <guid isPermaLink="true">http://gxj.sz.gov.cn/gkmlpt/content/13/13140/post_13140528.html?jump=true</guid>
       <category>地方政府 · AI 落地</category>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京经济技术开发区管理委员会：北京经开区印发人工智能终端产业高质量发展若干措施，围绕端侧异构计算、多模态感知融合、空间计算等核心技术攻关，布局“共享工厂”、激活工业制造与政务服务等重点领域融合应用，提出到2030年产业规模突破500亿元、打造不少于10个典型场景应用。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>深圳市工业和信息化局：深圳市工信局发布“人工智能+”场景联合攻关重点项目（第一批）清单，组织产业链上下游企业、高校院所、新型研发机构开展联合攻关，突破关键技术、验证创新产品、打造标杆场景。</description>
     </item>
     <item>
-      <title>北京市昌平区人民政府办公室关于印发《昌平区推动“人工智能+”创新发展行动计划（2026—2028年）》的通知</title>
-      <link>https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261230_270913.html</link>
-      <guid isPermaLink="true">https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261230_270913.html</guid>
+      <title>2026年中关村科学城人工智能企业算力补贴申报指南</title>
+      <link>https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842416.shtml</link>
+      <guid isPermaLink="true">https://zyk.bjhd.gov.cn/zwdt/zcwj/202612/t20261231_4842416.shtml</guid>
       <category>地方政府 · AI 落地</category>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0800</pubDate>
-      <description>北京市昌平区人民政府办公室：昌平区印发“人工智能+”创新发展行动计划（2026—2028年），构建“1+2+N”体系，聚焦“人工智能+生命健康”“人工智能+能源”两大方向，并拓展智慧政务、智能制造、城市治理、安全应急等示范场景，提出形成不少于20个深度应用场景。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>北京市海淀区人民政府（中关村科学城管委会）：中关村科学城发布2026年AI企业算力补贴申报指南，重点支持世界模型、科学智能模型、AI原生方向，单家主体最高2000万元扶持，申报期为2027年1月1日至1月20日。</description>
     </item>
     <item>
-      <title>广西网信办通报2起生成式人工智能服务违法违规案件</title>
-      <link>https://k.sina.cn/article_1926394011_72d2709b01901umcn.html</link>
-      <guid isPermaLink="true">https://k.sina.cn/article_1926394011_72d2709b01901umcn.html</guid>
+      <title>江苏省生成式人工智能服务已备案信息公告（2026年12月31日）</title>
+      <link>https://www.jswx.gov.cn/fwhd/tzgg/202612/t20261231_1383212.shtml</link>
+      <guid isPermaLink="true">https://www.jswx.gov.cn/fwhd/tzgg/202612/t20261231_1383212.shtml</guid>
       <category>地方政府 · AI 落地</category>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
-      <description>广西壮族自治区互联网信息办公室（广西电视台综艺频道报道）：广西壮族自治区互联网信息办公室依法查处2起未按规定开展安全评估、未履行算法备案手续，擅自提供具有舆论属性或社会动员能力的生成式人工智能服务案件，分别责令限期改正或立即改正，并给予警告、通报批评处罚。</description>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>江苏网信网（江苏省网信办）：截至2026年12月31日，江苏省新增4款已完成备案的生成式人工智能服务，累计备案148款，要求已上线应用公示备案信息并添加生成合成内容标识。</description>
+    </item>
+    <item>
+      <title>北京市自然科学基金委员会办公室关于发布2027年度北京市自然科学基金第一批项目（储备）指南的通知</title>
+      <link>https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261231_271034.html</link>
+      <guid isPermaLink="true">https://www.ncsti.gov.cn/kjdt/tzgg/202612/t20261231_271034.html</guid>
+      <category>地方政府 · AI 落地</category>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+      <description>北京市自然科学基金委员会办公室：2027年度交叉融合重点项目（储备）围绕人工智能赋能基础学科和人工智能赋能典型科学应用场景布局29个指南，联合基金涵盖医学人工智能等方向，服务北京建设人工智能创新策源地。</description>
     </item>
   </channel>
 </rss>
